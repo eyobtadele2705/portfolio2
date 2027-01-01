@@ -12,7 +12,14 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ['var(--font-archivo)', 'system-ui', 'sans-serif'],
+      },
       colors: {
+        // Theme: banknote green, deep ink and engraver's plum
+        note: '#DFEBE4',
+        ink: '#103B36',
+        plum: '#781C55',
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {
